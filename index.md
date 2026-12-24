@@ -31,9 +31,12 @@ We use this data to save your progress, to run the online features you choose to
 
 ## Ads
 
-Solo levels may show ads. They are provided by Unity LevelPlay (ironSource) and Unity Ads. **They only start if you allow it in the game.** If you do, these partners may store and use data from your device, such as the advertising ID, IP address, device information and how you interact with ads, to show and measure personalized ads.
+Solo levels may show ads. They are provided by Unity LevelPlay (ironSource) and Unity Ads. **Before the first ad, the game asks if ads may be personalized.**
 
-If you don't allow it, the ad service doesn't start and you see no ads. You can change your choice at any time in **Settings > Privacy** in the main menu. Players under 16 should choose "Don't allow".
+- **If you allow it,** these partners may store and use data from your device, such as the advertising ID, IP address, device information and how you interact with ads, to show and measure personalized ads.
+- **If you don't allow it,** you still see ads, but we tell these partners that you haven't consented, so the ads are not personalized. They still receive technical data needed to deliver ads, limit how often you see them and prevent fraud, such as your IP address and device information (our legitimate interest in keeping the game free).
+
+You can change your choice at any time in **Settings > Privacy** in the main menu. Players under 16 should choose "Don't allow". Premium removes all ads.
 
 ## Purchases
 
