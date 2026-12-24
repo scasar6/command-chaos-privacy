@@ -23,7 +23,7 @@ If you signed in with Google, please write from that email address. We may ask a
 
 - your player account and its link to your Google account
 - Solo progress, stars, best times and statistics
-- nickname and country
+- nickname, country and avatar
 - rating and Daily Challenge results
 
 ## What can remain
