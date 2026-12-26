@@ -1,6 +1,6 @@
 # Privacy Policy – Command Chaos
 
-**Last updated:** December 24, 2026
+**Last updated:** December 26, 2026
 
 Command Chaos is a mobile game by Casko Labs ("we"). This policy explains what data the game uses and why. Questions or requests: scasar6@gmail.com.
 
@@ -22,6 +22,8 @@ The game is meant for players aged 13 and over.
 - the avatar picture you choose, if any
 - your rating, number of matches, match results and Daily Challenge times
 - your moves during online matches and the Daily Challenge, to show them to your opponent and to check results
+- if you report a player: your player ID, the reported player and nickname, the reason and the date, so we can look into it
+- the players you have blocked: kept on your device, and shared with the matchmaking service while you look for an opponent, so you two aren't matched
 
 Your nickname, country, avatar, rating and Daily Challenge time are visible to other players. Please don't use your real name as a nickname.
 
@@ -54,6 +56,7 @@ This deletes your progress, statistics, nickname, country, avatar, rating, Daily
 
 - an empty leaderboard entry named "Deleted", without your results and not shown in the game
 - records of past online matches (player ID, times, result), without your nickname or email. They are part of your opponents' results too.
+- reports you sent about other players (with your player ID)
 
 Purchases are kept by Google Play under its own rules.
 

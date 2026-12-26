@@ -30,6 +30,7 @@ If you signed in with Google, please write from that email address. We may ask a
 
 - an empty leaderboard entry named "Deleted", without your results and not shown in the game
 - records of past online matches (player ID, times, result), without your nickname or email, because they are part of your opponents' results too
+- reports you sent about other players (with your player ID)
 
 They are kept while the game's online features run.
 

@@ -1,6 +1,6 @@
 # Terms of Use – Command Chaos
 
-**Last updated:** December 24, 2026
+**Last updated:** December 26, 2026
 
 These terms apply to the mobile game Command Chaos by Casko Labs ("we"). By playing the game, you agree to them. If you don't agree, please don't use the game. Questions: scasar6@gmail.com.
 
@@ -20,7 +20,7 @@ Please don't:
 - disturb the game's servers or other players
 - use a nickname that is offensive, pretends to be someone else, or contains personal data
 
-If you do, we may change your nickname, remove your results, or limit or close your access to online features. If you think we made a mistake, write to us.
+You can report or block another player by tapping them on the leaderboard, or after a match. If you break these rules, we may change or hide your nickname, remove your results, or limit or close your access to online features. If you think we made a mistake, write to us.
 
 ## Using the game
 
